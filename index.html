@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio Data Analyst de Lamya DAMENE - Spécialiste SQL, Python, Power BI, Apache Superset & Excel.">
+  <meta name="author" content="Lamya DAMENE">
+  <title>Lamya DAMENE | Data Analyst & Business Intelligence Portfolio</title>
+  
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS Principal -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Glow Canvas -->
+  <div class="ambient-glow glow-1"></div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-chart-column"></i></span>
+        <span class="logo-text">Lamya<span class="highlight">Damene</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">À propos</a></li>
+        <li><a href="#skills" class="nav-link">Compétences</a></li>
+        <li><a href="#projects" class="nav-link">Projets</a></li>
+        <li><a href="#workflow" class="nav-link">Méthodologie</a></li>
+        <li><a href="#contact" class="nav-link btn-nav">Me Contacter</a></li>
+      </ul>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu mobile">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section Épurée & Personnalisée -->
+  <header class="hero" id="about">
+    <!-- Canvas d'animation interactive de réseau de données -->
+    <canvas id="heroCanvas" class="hero-canvas"></canvas>
+
+    <div class="hero-container text-center">
+      <div class="hero-content">
+        
+        <!-- Badge statut -->
+        <div class="badge-status">
+          <span class="status-dot pulse"></span> Disponible pour opportunités Data Analyst
+        </div>
+
+        <!-- Nom & Titre Principal -->
+        <h1 class="hero-title">
+          Lamya DAMENE <br>
+          <span class="gradient-text glow-title">Data Analyst & BI</span>
+        </h1>
+
+        <!-- Sous-titre concis -->
+        <p class="hero-subtitle">
+          Transformatrice de données brutes en insights métiers décisionnels.<br>
+          <span class="tech-pills">
+            <span>SQL</span>
+            <span>Python (Pandas)</span>
+            <span>Power BI</span>
+            <span>Apache Superset</span>
+            <span>Excel</span>
+          </span>
+        </p>
+
+        <!-- Boutons d'action -->
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary glow-btn">
+            <i class="fa-solid fa-rocket"></i> Explorer mes Projets
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <i class="fa-solid fa-envelope"></i> Me Contacter
+          </a>
+        </div>
+
+        <!-- Liens Sociaux -->
+        <div class="hero-socials">
+          <a href="https://github.com" target="_blank" rel="noopener" class="social-link" title="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link" title="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Bandeau de Statistiques Épuré -->
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-number" data-target="100">0%</div>
+          <div class="stat-label">Traçabilité & Rigueur SQL</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="100">0%</div>
+          <div class="stat-label">Dashboards BI Interactifs</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="5">0</div>
+          <div class="stat-label">Technologies Clés Maîtrisées</div>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Section Compétences / Stack Technique -->
+  <section class="skills-section" id="skills">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="section-tag">Stack Technique</span>
+        <h2 class="section-title">Mes Outils d'Analyse & Visualisation</h2>
+        <p class="section-desc">Une maîtrise complète du cycle de vie des données, de l'ingestion à la restitution décisionnelle.</p>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-card bento-wide">
+          <div class="bento-icon sql-color"><i class="fa-solid fa-database"></i></div>
+          <div class="bento-content">
+            <h3>SQL & Data Warehousing</h3>
+            <p>Conception de requêtes complexes, CTEs, fonctions de fenêtrage (Window functions), agrégations avancées et modélisation relationnelle.</p>
+            <div class="skill-tags">
+              <span>PostgreSQL</span><span>SQLite</span><span>Window Functions</span><span>CTEs</span><span>Modélisation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <div class="bento-icon python-color"><i class="fa-brands fa-python"></i></div>
+          <div class="bento-content">
+            <h3>Python & Pandas</h3>
+            <p>Scripts ETL automatisés, nettoyage de données volumineuses, web scraping et analyses statistiques reproductibles.</p>
+            <div class="skill-tags">
+              <span>Pandas</span><span>NumPy</span><span>BeautifulSoup</span><span>Jupyter</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <div class="bento-icon powerbi-color"><i class="fa-solid fa-chart-line"></i></div>
+          <div class="bento-content">
+            <h3>Power BI</h3>
+            <p>Tableaux de bord exécutifs, modélisation en étoile (Star Schema), mesures DAX complexes et publication NovyPro/Power BI Service.</p>
+            <div class="skill-tags">
+              <span>DAX</span><span>Power Query</span><span>Star Schema</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <div class="bento-icon superset-color"><i class="fa-solid fa-fire"></i></div>
+          <div class="bento-content">
+            <h3>Apache Superset</h3>
+            <p>Visualisation de données Open Source sur le web, intégration Modern Data Stack et SQL Lab interactif.</p>
+            <div class="skill-tags">
+              <span>Open Source</span><span>SQL Lab</span><span>Modern Data Stack</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <div class="bento-icon excel-color"><i class="fa-solid fa-file-excel"></i></div>
+          <div class="bento-content">
+            <h3>Excel Avancé</h3>
+            <p>Tableaux croisés dynamiques, formules complexes (XLOOKUP), Power Pivot et audit rapide de données financières et opérationnelles.</p>
+            <div class="skill-tags">
+              <span>Power Pivot</span><span>XLOOKUP</span><span>TCD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Méthodologie -->
+  <section class="workflow-section" id="workflow">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="section-tag">Workflow</span>
+        <h2 class="section-title">Ma Méthodologie en 4 Étapes</h2>
+        <p class="section-desc">Une approche structurée pour garantir la fiabilité des données et la pertinence des résultats.</p>
+      </div>
+
+      <div class="workflow-steps">
+        <div class="workflow-step">
+          <div class="step-badge">01</div>
+          <h3>Question Business</h3>
+          <p>Cadrage du problème métier et définition des KPIs cibles.</p>
+        </div>
+        <div class="workflow-step">
+          <div class="step-badge">02</div>
+          <h3>ETL & SQL</h3>
+          <p>Nettoyage Pandas, requêtes SQL et structuration relationnelle.</p>
+        </div>
+        <div class="workflow-step">
+          <div class="step-badge">03</div>
+          <h3>Dashboard BI</h3>
+          <p>Création de mesures DAX et visualisations Power BI / Superset.</p>
+        </div>
+        <div class="workflow-step">
+          <div class="step-badge">04</div>
+          <h3>Recommandations</h3>
+          <p>Synthèse des insights et actions correctives préconisées.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Projets -->
+  <section class="projects-section" id="projects">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="section-tag">Projets</span>
+        <h2 class="section-title">Portfolio d'Analyses de Données</h2>
+        <p class="section-desc">Filtrez mes projets selon vos outils de prédilection.</p>
+      </div>
+
+      <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">Tous les projets</button>
+        <button class="filter-btn" data-filter="sql">SQL</button>
+        <button class="filter-btn" data-filter="python">Python / Pandas</button>
+        <button class="filter-btn" data-filter="powerbi">Power BI</button>
+        <button class="filter-btn" data-filter="superset">Apache Superset</button>
+        <button class="filter-btn" data-filter="excel">Excel</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Généré dynamiquement par app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal pour les détails de projet -->
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-container">
+      <button class="modal-close" id="modalClose" aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-body" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <div class="section-container">
+      <div class="contact-card">
+        <div class="contact-info">
+          <span class="section-tag">Contact</span>
+          <h2>Échangeons sur vos besoins Data</h2>
+          <p>À la recherche de nouveaux défis en Data Analyse. Contactez-moi directement ou envoyez-moi un message.</p>
+          
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <span>Email</span>
+                <strong>lamya.damene@example.com</strong>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fa-brands fa-linkedin-in"></i>
+              <div>
+                <span>LinkedIn</span>
+                <strong>linkedin.com/in/lamya-damene</strong>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fa-brands fa-github"></i>
+              <div>
+                <span>GitHub</span>
+                <strong>github.com/lamya-damene</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" onsubmit="event.preventDefault(); alert('Message envoyé avec succès !');">
+          <h3>Envoyer un message à Lamya</h3>
+          <div class="form-group">
+            <label for="name">Nom complet</label>
+            <input type="text" id="name" required placeholder="Ex: Jean Dupont">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" required placeholder="jean.dupont@example.com">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" required placeholder="Bonjour Lamya, j'ai découvert votre portfolio..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            <i class="fa-solid fa-paper-plane"></i> Envoyer le Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>&copy; 2026 Lamya DAMENE — Portfolio Data Analyst.</p>
+      <p class="footer-sub">Python • Pandas • SQL • Power BI • Apache Superset • Excel</p>
+    </div>
+  </footer>
+
+  <!-- JS Principal -->
+  <script src="app.js"></script>
+</body>
+</html>
